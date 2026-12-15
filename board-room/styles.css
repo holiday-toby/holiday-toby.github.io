@@ -117,6 +117,12 @@ a.game-choice {
   font-weight: 900;
 }
 
+.magic-book-mark {
+  background: radial-gradient(circle at 34% 28%, #ffe7ef, #ec7798 64%, #a83f69);
+  color: #fff8fb;
+  font-weight: 900;
+}
+
 .game-choice strong {
   display: block;
   font-size: 24px;
